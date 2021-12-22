@@ -1,0 +1,13 @@
+# Application (Module) Build Sequence
+Applications (Modules) are to be built in the following order:
+1. Business Entity Library
+2. System Management Library
+3. System Management
+4. Human Resource Management Library
+5. Human Resource Management
+8. Client Management Library
+9. Client Management
+10. Report Management Library
+11. Report Management
+14. Standards Compliance Library
+15. Standards Compliance
