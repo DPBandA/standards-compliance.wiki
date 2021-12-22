@@ -1,0 +1,1 @@
+This page deals with the management of the database that supports the application.
