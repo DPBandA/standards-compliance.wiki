@@ -3,5 +3,5 @@
 2. Create a new release with a unique tag e.g. v3.16.2.
 3. Upload the WAR file for the new release e.g. standards-compliance-3.16.2.war.
 4. Download and deploy the WAR file in the application server e.g. Glassfish.
-5. Update the system option "SCVersion" with the new version e.g. 3.16.2.
+5. Update the system option "SCv" with the new version e.g. 3.16.2.
 6. Test and verify newly updated or added features.
