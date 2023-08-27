@@ -38,7 +38,7 @@ The following projects were initiated or proposed in order to achieve the object
 ## Standard Compliance Web Application
 The Standard Compliance (ComplianceConnect) web application project aims to development software to be inline with the procedures and requirements of the NCRA. The application is being developed as an extension to the Job Management & Tracking System (JMTS) web application which is currently being used by the NCRA.
 
-The development of ComplianceConnect involves the update of the Standards Compliance module of the JMTS and adding modules for the Legal Metrology and Foods Inspectorate.
+The development of ComplianceConnect involves the update of the Standards Compliance module of the JMTS and adding modules for Legal Metrology and Foods Inspectorate.
 
 ## ComplianceConnect Firewall 
 
