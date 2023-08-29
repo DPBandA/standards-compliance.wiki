@@ -12,6 +12,6 @@
 
 [Database Management](https://github.com/DPBandA/standards-compliance/wiki/Database-Management)
 
-[Digital Transformation Initiative](https://github.com/DPBandA/standards-compliance/wiki/Digital-Transformation-Initiative)
+[Digital Transformation](https://github.com/DPBandA/standards-compliance/wiki/Digital-Transformation)
 
 </span>
