@@ -38,6 +38,9 @@ The Standard Compliance (ComplianceConnect) web application project aims to deve
 
 The development of ComplianceConnect involves the update of the Standards Compliance module of the JMTS and adding modules for Legal Metrology and Foods Inspectorate.
 
+## Client Report Accessibility
+Reports prepared by the labs for client tests are distributed manually. It is required that said reports be uploaded by the labs and accessible only to designated persons thus increasing efficiency of the NCRA and ease of access of the reports
+
 ## ComplianceConnect Firewall 
 It is proposed that a project be undertaken to create a firewall between the organizations within ComplianceConnect/JMTS so that enties such as clients and jobs for any organization cannot be accessed by another organization. This feature would satisfy regulatory and security requirements. The implementation details of this feature would be given in the project repository for ComplianceConnect/JMTS.
 
